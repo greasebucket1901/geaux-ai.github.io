@@ -131,7 +131,8 @@
   footer{border-top:1px solid var(--rule);padding:34px 0;}
   .footrow{max-width:1080px;margin:0 auto;padding:0 28px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center;}
   .footrow .brand{font-size:18px;}
-  footer .meta{font-size:12.5px;color:var(--muted);}
+  footer .meta{font-size:12.5px;color:var(--muted);transition:color .16s;}
+  footer .meta:hover{color:var(--accent);}
   .disclaim{max-width:1080px;margin:22px auto 0;padding:0 28px;font-size:11px;color:#A79C89;}
 </style>
 </head>
@@ -215,7 +216,7 @@
 
 <footer>
   <div class="footrow">
-    <div class="meta">geauxai2026@gmail.com</div>
+    <a class="meta" href="mailto:geauxai2026@gmail.com">geauxai2026@gmail.com</a>
   </div>
   <div class="disclaim">Geaux AI is a personal project by an LSU student, not affiliated with or endorsed by Louisiana State University. Every solution is reviewed and tested before it's handed over.</div>
 </footer>
